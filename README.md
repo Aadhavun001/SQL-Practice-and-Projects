@@ -1,33 +1,31 @@
-SQL Practice & Projects
 
-A collection of SQL practice exercises, assignments, and hands-on projects using MySQL.
+# SQL Practice and Projects
 
-This repository showcases my learning and practical implementation of SQL concepts, including database creation, table management, constraints, data manipulation, queries, and database operations.
+A collection of SQL practice exercises, assignments, and hands-on database projects using MySQL.
 
-Technologies
+## Technologies Used
+- MySQL
+- MySQL Workbench
 
-MySQL
+## Topics Covered
+- Database and Table Creation
+- SQL Constraints
+- Data Manipulation (INSERT, UPDATE, DELETE)
+- Data Retrieval (SELECT)
+- Filtering and Sorting
+- Aggregate Functions
+- GROUP BY and HAVING
+- Joins and Subqueries
 
-MySQL Workbench
+## Repository Contents
+- SQL Practice Exercises
+- Database Assignments
+- Query Examples
+- Hands-on SQL Projects
 
-Topics Covered
+## Objective
+To develop and strengthen SQL skills through practical
+exercises, database management, and real-world scenarios.
 
-Database & Table Creation
+---
 
-SQL Constraints
-
-INSERT, UPDATE & DELETE
-
-SELECT Queries
-
-Filtering & Sorting
-
-Aggregate Functions
-
-GROUP BY & HAVING
-
-Joins & Subqueries
-
-Purpose
-
-To strengthen my SQL knowledge through practical exercises and real-world database scenarios.
