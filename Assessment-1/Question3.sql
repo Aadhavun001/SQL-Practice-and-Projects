@@ -1,0 +1,11 @@
+use companydb;
+create table students(Student_ID int,Student_Name varchar(50),Course varchar(50),Marks int,City varchar(30));
+insert into Students values(101,'Arun','BCA',85,'Chennai'),(102, 'Priya','BSc',90,'Coimbatore'),(103,'Karthik','BCA',78,'Madurai'),(104,'Divya','BCom',88,'Salem'),(105,'Rahul','MCA',75,'Trichy');
+select*from students;
+update students set course='Btech' where student_id=101;
+select*from students;
+update students set marks=95 where student_id=102;
+update students set marks=82 where student_id=103;
+select*from students;
+update students set city='Chennai' where student_id=104;
+select*from students;
