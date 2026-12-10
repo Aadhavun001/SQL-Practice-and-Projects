@@ -1,1 +1,11 @@
 CREATE DATABASE CompanyDB3;
+USE CompanyDB3;
+show TABLES;
+DESCRIBE employees;
+SELECT* FROM employees;
+SELECT UPPER(emp_name) AS employee_name FROM employees;
+SELECT emp_name, YEAR(joining_date) AS Joining_Year FROM employees;
+SELECT* FROM employees WHERE joining_date > '2023-12-31';
+SELECT department, SUM(salary) AS Total_Salary FROM employees GROUP BY department;
+SELECT department, AVG(salary) AS Average_Salary FROM employees GROUP BY department HAVING AVG(salary) > 40000;
+SELECT department, SUM(salary) AS Total_Salary FROM employees GROUP BY department ORDER BY Total_Salary DESC LIMIT 1;
