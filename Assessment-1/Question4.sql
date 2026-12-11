@@ -1,0 +1,10 @@
+use companydb;
+create table Products(Product_ID int,Products_Name varchar(50),Category varchar(30),Price Decimal(10,2),Stock_Quantity int);
+insert into Products values(1,'Laptop','Electronics',55000.00,10),(2,'Mobile','Electronics',20000.00,15),(3,'Headphones','Accessories',1500.00,25),(4,'Keyboard','Accessories',1000.00,30),(5,'Chair','Furniture',5000.00,12);
+select*from products;
+update products set price=60000.00 where product_id=1;
+update products set Stock_quantity=20 where product_id=2;
+update products set Stock_quantity=35 where product_id=3;
+select*from products;
+delete from products where product_id=5;
+select*from products;
